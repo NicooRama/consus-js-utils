@@ -1,25 +1,31 @@
 {
   "name": "consus-utils",
   "version": "1.0.0",
-  "description": "Utils de consus",
-  "main": "index.js",
+  "description": "Describe consus-utils here",
+  "main": "lib/index.js",
+  "module": "es/index.js",
+  "files": [
+    "es",
+    "lib",
+    "umd"
+  ],
   "scripts": {
-    "start": "node index.js",
-    "build": "rimraf dist && mkdir dist && babel ./ --out-dir dist --ignore ./node_modules ./dist",
-    "test": "jest"
-  },
-  "author": "Nicolás Rama",
-  "license": "ISC",
-  "devDependencies": {
-    "@babel/cli": "^7.5.5",
-    "@babel/core": "^7.5.5",
-    "@babel/preset-env": "^7.5.5",
-    "@babel/preset-es2015": "^7.0.0-beta.53",
-    "create-index": "^2.4.0",
-    "rimraf": "^2.6.3"
+    "build": "nwb build-web-module",
+    "clean": "nwb clean-module",
+    "prepublishOnly": "npm run build",
+    "test": "nwb test",
+    "test:coverage": "nwb test --coverage",
+    "test:watch": "nwb test --server"
   },
   "dependencies": {
     "dateformat": "^3.0.3",
     "moment": "^2.24.0"
-  }
+  },
+  "devDependencies": {
+    "nwb": "0.23.x"
+  },
+  "author": "",
+  "homepage": "",
+  "license": "MIT",
+  "repository": ""
 }
