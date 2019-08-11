@@ -8,7 +8,7 @@ const normalizePageSelected = (elementsCount, pageSize, pageNumber) => pageCount
 const pageCount = (elementsCount, pageSize) => Math.ceil(elementsCount / pageSize);
 const areNavigationNecesary = (pageCount) => pageCount <= 1;
 
-const PaginationUtils = {
+export const PaginationUtils = {
     normalizePageSelected,
     pageCount,
     areNavigationNecesary,
@@ -20,5 +20,3 @@ const PaginationUtils = {
         return {elements: elementsOfPage, pageNumber};
     }
 };
-
-export default PaginationUtils;
