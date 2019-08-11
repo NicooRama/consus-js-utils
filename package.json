@@ -24,7 +24,7 @@
   "devDependencies": {
     "nwb": "0.23.x"
   },
-  "author": "",
+  "author": "Nicolás Rama",
   "homepage": "",
   "license": "MIT",
   "repository": "https://bitbucket.org/NicooRama/consus-utils"
