@@ -1,0 +1,11 @@
+{
+  "name": "consus-utils",
+  "version": "1.0.0",
+  "description": "Utils de consus",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest"
+  },
+  "author": "Nicolás Rama",
+  "license": "ISC"
+}
