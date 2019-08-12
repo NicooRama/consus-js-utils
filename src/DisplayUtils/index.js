@@ -1,1 +1,1 @@
-export {displayString, displayObject} from "./DisplayUtils"
+export {displayString, displayObject, normalizeDisplay} from "./DisplayUtils"
