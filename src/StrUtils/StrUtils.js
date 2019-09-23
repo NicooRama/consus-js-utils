@@ -7,7 +7,7 @@ const normalize = (str) => removeAccents(str.toLowerCase());
 const normalizedCompare = (str1, str2) => {
     if(!str1 && !str2) return true;
     if((str1 && !str2) || (!str1 && str2)) return false;
-    return this.removeAccents(str1.toLowerCase()) === this.removeAccents(str2.toLowerCase());
+    return removeAccents(str1.toLowerCase()) === this.removeAccents(str2.toLowerCase());
 };
 
 const firstCapitalize = (str) => {
