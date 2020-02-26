@@ -1,1 +1,1 @@
-export {emptyFunc} from "./FuncUtils"
+export {emptyFunc, memoize} from "./FuncUtils"
