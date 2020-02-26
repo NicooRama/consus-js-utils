@@ -1,6 +1,6 @@
 export {removeByProperty, replaceOrPushById, removeByIndex, removeById} from "./ArrayUtils"
 export {displayString, displayObject, normalizeDisplay} from "./DisplayUtils"
-export {emptyFunc} from "./FuncUtils"
+export {emptyFunc, memoize} from "./FuncUtils"
 export {generateDomId} from "./GeneratorUtils";
 export {roundToTwoDecimals} from "./MathUtils"
 export {MyDateUtils} from "./MyDateUtils"
