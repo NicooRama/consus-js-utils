@@ -1,6 +1,6 @@
 {
   "name": "@consus/js-utils",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Describe consus-utils here",
   "main": "lib/index.js",
   "module": "es/index.js",
