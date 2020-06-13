@@ -5,7 +5,7 @@
  * @param value
  * @param property
  */
-export const removeByProperty = (array,value,property) => {
+export const removeByProperty = (array: any[], value: any, property: string): void => {
     const index = array.findIndex(element => element[property] === value);
     if(index!==-1) array.splice(index, 1);
 };
@@ -17,20 +17,20 @@ export const removeByProperty = (array,value,property) => {
  * @param newElement
  * @param idProperty: "_id" por defecto
  */
-export const replaceOrPushById = (array, newElement, idProperty="_id") => {
-    const index = array.findIndex(element => element[idProperty] === newElement[idProperty]);
+export const replaceOrPushById = (array: any[], newElement: any, idProperty:string ="_id"): void => {
+    const index: number = array.findIndex(element => element[idProperty] === newElement[idProperty]);
     index===-1 ? array.push(newElement) : array[index] = newElement;
 };
 
-export const removeById = (array,value) => {
+export const removeById = (array: any[], value:any): void => {
     removeByProperty(array,value,"_id");
 };
 
-export const removeByMongoId = (array,value) => {
+export const removeByMongoId = (array: any[], value:any): void => {
     removeByProperty(array,value,"_id");
 };
 
-export const removeByNormalId = (array,value) => {
+export const removeByNormalId = (array: any[], value:any): void => {
     removeByProperty(array,value,"id");
 };
 
@@ -40,4 +40,4 @@ export const removeByNormalId = (array,value) => {
  * @param index
  * @returns {T[]}
  */
-export const removeByIndex = (array, index) => array.splice(index, 1);
+export const removeByIndex = (array: any[], index: number): any[] => array.splice(index, 1);

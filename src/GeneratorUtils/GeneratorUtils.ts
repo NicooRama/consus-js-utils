@@ -1,6 +1,6 @@
-let lastIdGenerated = -1;
+let lastIdGenerated: number = -1;
 
-export const generateDomId = () => {
+export const generateDomId = (): string => {
     lastIdGenerated++;
     return `id${lastIdGenerated}`;
 };

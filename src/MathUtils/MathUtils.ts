@@ -1,1 +1,1 @@
-export const roundToTwoDecimals = num => Math.round(num * 100) / 100;
+export const roundToTwoDecimals = (num: number): number => Math.round(num * 100) / 100;
