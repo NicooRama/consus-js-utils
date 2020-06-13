@@ -1,5 +1,6 @@
 /**
  * Elimina el primer elemento que matchea con el valor de la propiedad elegida
+ * TODO: modificar para que pueda borrarse segun propiedades anidadas, ejmplo: foo.bar.id
  * @param array
  * @param value
  * @param property
