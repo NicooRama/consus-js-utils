@@ -1,0 +1,14 @@
+{
+  "compilerOptions": {
+    "target": "es6",
+    "module": "commonjs",
+    "outDir": "dist",
+    "sourceMap": true,
+    "inlineSources": true,
+    "esModuleInterop": true,
+    "baseUrl": "./packages",
+    "declaration": true
+  },
+  "include": ["packages/**/src/**/*.ts", "packages/**/test/**/*.ts", "packages/index.ts"],
+  "exclude": ["node_modules", ".vscode", ".idea"]
+}

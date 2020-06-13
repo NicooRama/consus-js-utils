@@ -1,5 +1,5 @@
 import expect from 'expect'
-import {normalizeDisplay} from "../src/DisplayUtils";
+import {normalizeDisplay} from "../src/DisplayUtils/index";
 
 describe('DisplayUtils', () => {
     describe('normalizeDisplay', () => {

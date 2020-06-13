@@ -34,7 +34,7 @@ const toNumber = (str) => Number(str.replace(",","."));
 const isString = (str) => typeof str === 'string';
 
 
-exports.StrUtils = {
+export const StrUtils = {
     removeAccents,
     normalize,
     normalizedCompare,

@@ -1,5 +1,5 @@
 import expect from 'expect'
-import {generateDomId} from "../src/GeneratorUtils";
+import {generateDomId} from "../src/GeneratorUtils/index";
 
 describe('GeneratorUtils', () => {
     describe('generateDomId', () => {

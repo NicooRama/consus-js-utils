@@ -1,5 +1,5 @@
 import expect from 'expect'
-import {PaginationUtils} from "../src/PaginationUtils";
+import {PaginationUtils} from "../src/PaginationUtils/index";
 
 describe('PaginationUtils', () => {
     describe('pageCount', () => {

@@ -1,5 +1,5 @@
 import expect from 'expect'
-import {removeByIndex, removeByProperty, replaceOrPushById} from "../src/ArrayUtils";
+import {removeByIndex, removeByProperty, replaceOrPushById} from "../src/ArrayUtils/index";
 
 describe('ArrayUtils', () => {
     describe('removeByIndex', () => {
