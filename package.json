@@ -2,27 +2,27 @@
   "name": "@consus/js-utils",
   "version": "1.2.0",
   "description": "Describe consus-utils here",
-  "main": "lib/index.js",
-  "module": "es/index.js",
-  "files": [
-    "es",
-    "lib",
-    "umd"
-  ],
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
   "scripts": {
-    "build": "nwb build-web-module",
-    "clean": "nwb clean-module",
-    "prepublishOnly": "npm run build",
-    "test": "nwb test",
-    "test:coverage": "nwb test --coverage",
-    "test:watch": "nwb test --server"
+    "test": "jest --watch",
+    "clear_jest": "jest --clearCache",
+    "test-coverage": "jest --coverage --passWithNoTests",
+    "clean": "rimraf dist/",
+    "prepublish": "npm run clean && tsc",
+    "build": "npm run clean && tsc",
+    "unsafe-publish": "npm run build && git add . && git commit -m \"unsafe publish\" && git push origin master && npm version patch && npm publish"
   },
   "dependencies": {
     "dateformat": "^3.0.3",
     "moment": "^2.24.0"
   },
   "devDependencies": {
-    "nwb": "0.23.x"
+    "@types/jest": "^26.0.0",
+    "jest": "^26.0.1",
+    "rimraf": "^3.0.2",
+    "ts-jest": "^26.1.0",
+    "typescript": "^3.9.3"
   },
   "author": "Nicolás Rama",
   "homepage": "",

@@ -2,9 +2,64 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/jest.config.js" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/tsconfig.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.gitignore" beforeDir="false" afterPath="$PROJECT_DIR$/.gitignore" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/consus-utils.iml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/consus-utils.iml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.travis.yml" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/CONTRIBUTING.md" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/README.md" beforeDir="false" afterPath="$PROJECT_DIR$/README.md" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ArrayUtils/ArrayUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ArrayUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/DisplayUtils/DisplayUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/DisplayUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/FuncUtils/FuncUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/FuncUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/GeneratorUtils/GeneratorUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/GeneratorUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MathUtils/MathUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MathUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyDateUtils/MyDateUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/MyDateUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ObjectUtils/ObjectUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/ObjectUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/PaginationUtils/PaginationUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/PaginationUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/SortUtils/SortUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/SortUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/StrUtils/StrUtils.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/StrUtils/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/lib/index.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/nwb.config.js" beforeDir="false" />
+      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ArrayUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/DisplayUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/DisplayUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/FuncUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/GeneratorUtils/GeneratorUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/GeneratorUtils/GeneratorUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/GeneratorUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/GeneratorUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MathUtils/MathUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MathUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MyDateUtils/MyDateUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/MyDateUtils/MyDateUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/MyDateUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/MyDateUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/ObjectUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/ObjectUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/PaginationUtils/PaginationUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/PaginationUtils/PaginationUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/PaginationUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/PaginationUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SortUtils/SortUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/SortUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SortUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/StrUtils/StrUtils.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrUtils/StrUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/StrUtils/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/index.js" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/ArrayUtils.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/tests/ArrayUtils.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/DisplayUtils.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/tests/DisplayUtils.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/GeneratorUtils.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/tests/GeneratorUtils.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/PaginationUtils.test.js" beforeDir="false" afterPath="$PROJECT_DIR$/tests/PaginationUtils.test.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/tests/index-test.js" beforeDir="false" afterPath="$PROJECT_DIR$/tests/index-test.ts" afterDir="false" />
     </list>
     <ignored path="$PROJECT_DIR$/.tmp/" />
     <ignored path="$PROJECT_DIR$/temp/" />
@@ -18,88 +73,98 @@
   </component>
   <component name="FileEditorManager">
     <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
-      <file leaf-file-name="index.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/index.js">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="102">
-              <caret line="6" column="11" selection-start-line="6" selection-start-column="11" selection-end-line="6" selection-end-column="11" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="ObjectUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/es/ObjectUtils/ObjectUtils.js">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="170">
-              <caret line="10" column="27" selection-start-line="10" selection-start-column="27" selection-end-line="10" selection-end-column="27" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="ObjectUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.js">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="51">
-              <caret line="3" column="3" selection-start-line="3" selection-start-column="3" selection-end-line="3" selection-end-column="3" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="GeneratorUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/GeneratorUtils/GeneratorUtils.js">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="34">
-              <caret line="2" column="22" selection-start-line="2" selection-start-column="22" selection-end-line="2" selection-end-column="22" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="ArrayUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/es/ArrayUtils/ArrayUtils.js">
-          <provider selected="true" editor-type-id="text-editor">
-            <state relative-caret-position="374">
-              <caret line="22" selection-start-line="22" selection-end-line="22" />
-            </state>
-          </provider>
-        </entry>
-      </file>
-      <file leaf-file-name="FuncUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/es/FuncUtils/FuncUtils.js">
+      <file leaf-file-name="index.ts" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/SortUtils/index.ts">
           <provider selected="true" editor-type-id="text-editor">
             <state>
-              <caret column="47" selection-start-column="47" selection-end-column="47" />
+              <caret selection-end-column="60" />
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="index.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/FuncUtils/index.js">
+      <file leaf-file-name="PaginationUtils.ts" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/PaginationUtils/PaginationUtils.ts">
           <provider selected="true" editor-type-id="text-editor">
-            <state>
-              <caret column="22" selection-start-column="22" selection-end-column="22" />
+            <state relative-caret-position="79">
+              <caret line="19" column="19" selection-start-line="19" selection-start-column="19" selection-end-line="19" selection-end-column="19" />
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="FuncUtils.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/src/FuncUtils/FuncUtils.js">
+      <file leaf-file-name="package.json" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/package.json">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="221">
+              <caret line="13" column="44" selection-start-line="13" selection-start-column="44" selection-end-line="13" selection-end-column="44" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name=".gitignore" pinned="false" current-in-tab="true">
+        <entry file="file://$PROJECT_DIR$/.gitignore">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="85">
+              <caret line="5" column="5" selection-start-line="5" selection-start-column="5" selection-end-line="5" selection-end-column="5" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="tsconfig.json" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/tsconfig.json">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="187">
+              <caret line="11" column="26" selection-start-line="11" selection-start-column="26" selection-end-line="11" selection-end-column="26" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="jest.config.js" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/jest.config.js">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="34">
-              <caret line="2" column="23" selection-start-line="2" selection-start-column="16" selection-end-line="2" selection-end-column="23" />
+              <caret line="2" column="19" selection-start-line="2" selection-start-column="19" selection-end-line="2" selection-end-column="19" />
             </state>
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="index.js" pinned="false" current-in-tab="false">
-        <entry file="file://$PROJECT_DIR$/lib/index.js">
-          <provider selected="true" editor-type-id="text-editor" />
+      <file leaf-file-name="ArrayUtils.test.ts" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/tests/ArrayUtils.test.ts">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="204">
+              <caret line="12" column="34" lean-forward="true" selection-start-line="12" selection-start-column="34" selection-end-line="12" selection-end-column="34" />
+              <folding>
+                <element signature="e#0#27#0" expanded="true" />
+              </folding>
+            </state>
+          </provider>
         </entry>
       </file>
-      <file leaf-file-name="ArrayUtils.js" pinned="false" current-in-tab="true">
-        <entry file="file://$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js">
+      <file leaf-file-name="README.md" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/README.md">
+          <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+            <state split_layout="SPLIT">
+              <first_editor>
+                <caret column="14" selection-start-column="14" selection-end-column="14" />
+              </first_editor>
+              <second_editor />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="ArrayUtils.ts" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.ts">
           <provider selected="true" editor-type-id="text-editor">
             <state relative-caret-position="119">
-              <caret line="19" column="30" selection-start-line="19" selection-start-column="13" selection-end-line="19" selection-end-column="30" />
+              <caret line="7" column="59" lean-forward="true" selection-start-line="7" selection-start-column="59" selection-end-line="7" selection-end-column="59" />
+            </state>
+          </provider>
+        </entry>
+      </file>
+      <file leaf-file-name="DisplayUtils.ts" pinned="false" current-in-tab="false">
+        <entry file="file://$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.ts">
+          <provider selected="true" editor-type-id="text-editor">
+            <state relative-caret-position="170">
+              <caret line="11" column="45" selection-start-line="11" selection-start-column="45" selection-end-line="11" selection-end-column="45" />
             </state>
           </provider>
         </entry>
@@ -122,11 +187,17 @@
       <list>
         <option value="$PROJECT_DIR$/.idea/workspace.xml" />
         <option value="$PROJECT_DIR$/nwb.config.js" />
-        <option value="$PROJECT_DIR$/package.json" />
         <option value="$PROJECT_DIR$/src/FuncUtils/FuncUtils.js" />
         <option value="$PROJECT_DIR$/src/FuncUtils/index.js" />
         <option value="$PROJECT_DIR$/src/index.js" />
         <option value="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js" />
+        <option value="$PROJECT_DIR$/README.md" />
+        <option value="$PROJECT_DIR$/tsconfig.json" />
+        <option value="$PROJECT_DIR$/src/StrUtils/StrUtils.js" />
+        <option value="$PROJECT_DIR$/jest.config.js" />
+        <option value="$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.ts" />
+        <option value="$PROJECT_DIR$/package.json" />
+        <option value="$PROJECT_DIR$/.gitignore" />
       </list>
     </option>
   </component>
@@ -145,16 +216,17 @@
     </packageJsonPaths>
   </component>
   <component name="ProjectFrameBounds" extendedState="6">
-    <option name="x" value="1912" />
+    <option name="x" value="-8" />
     <option name="y" value="-8" />
-    <option name="width" value="1382" />
-    <option name="height" value="744" />
+    <option name="width" value="1936" />
+    <option name="height" value="1056" />
   </component>
   <component name="ProjectView">
     <navigator proportions="" version="1">
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
+      <pane id="Scope" />
       <pane id="ProjectPane">
         <subPane>
           <expand>
@@ -165,7 +237,24 @@
             <path>
               <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
               <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="dist" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
               <item name="src" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="ArrayUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="DisplayUtils" type="462c0819:PsiDirectoryNode" />
             </path>
             <path>
               <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
@@ -173,16 +262,70 @@
               <item name="src" type="462c0819:PsiDirectoryNode" />
               <item name="FuncUtils" type="462c0819:PsiDirectoryNode" />
             </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="GeneratorUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="MathUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="MyDateUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="ObjectUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="PaginationUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="SortUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="src" type="462c0819:PsiDirectoryNode" />
+              <item name="StrUtils" type="462c0819:PsiDirectoryNode" />
+            </path>
+            <path>
+              <item name="consus-utils" type="b2602c69:ProjectViewProjectNode" />
+              <item name="consus-utils" type="462c0819:PsiDirectoryNode" />
+              <item name="tests" type="462c0819:PsiDirectoryNode" />
+            </path>
           </expand>
           <select />
         </subPane>
       </pane>
-      <pane id="Scope" />
     </panes>
   </component>
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
     <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="nodejs_package_manager_path" value="npm" />
+    <property name="ts.external.directory.path" value="$PROJECT_DIR$/node_modules/typescript/lib" />
+    <property name="typescript-compiler-editor-notification" value="false" />
+  </component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="C:\Proyectos\consus-utils" />
+    </key>
   </component>
   <component name="RunDashboard">
     <option name="ruleStates">
@@ -196,17 +339,17 @@
       </list>
     </option>
   </component>
-  <component name="RunManager" selected="Node.js.ArrayUtils.test.js">
-    <configuration name="ArrayUtils.test.js" type="NodeJSConfigurationType" factoryName="Node.js" temporary="true" nameIsGenerated="true" path-to-js-file="ArrayUtils.test.js" working-dir="$PROJECT_DIR$/tests" />
-    <configuration name="index-test.js" type="NodeJSConfigurationType" factoryName="Node.js" temporary="true" nameIsGenerated="true" path-to-js-file="index-test.js" working-dir="$PROJECT_DIR$/tests" />
+  <component name="RunManager" selected="Node.js.ArrayUtils.test.ts">
+    <configuration name="ArrayUtils.test.ts" type="NodeJSConfigurationType" factoryName="Node.js" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/tests/ArrayUtils.test.ts" working-dir="$PROJECT_DIR$/tests" />
+    <configuration name="index-test.ts" type="NodeJSConfigurationType" factoryName="Node.js" temporary="true" nameIsGenerated="true" path-to-js-file="$PROJECT_DIR$/tests/index-test.ts" working-dir="$PROJECT_DIR$/tests" />
     <list>
-      <item itemvalue="Node.js.ArrayUtils.test.js" />
-      <item itemvalue="Node.js.index-test.js" />
+      <item itemvalue="Node.js.ArrayUtils.test.ts" />
+      <item itemvalue="Node.js.index-test.ts" />
     </list>
     <recent_temporary>
       <list>
-        <item itemvalue="Node.js.ArrayUtils.test.js" />
-        <item itemvalue="Node.js.index-test.js" />
+        <item itemvalue="Node.js.ArrayUtils.test.ts" />
+        <item itemvalue="Node.js.index-test.ts" />
       </list>
     </recent_temporary>
   </component>
@@ -243,27 +386,39 @@
       <workItem from="1588983694493" duration="1276000" />
       <workItem from="1590701001700" duration="681000" />
       <workItem from="1591847120956" duration="613000" />
+      <workItem from="1592082952223" duration="1480000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="25576000" />
+    <option name="totallyTimeSpent" value="27056000" />
+  </component>
+  <component name="TodoView">
+    <todo-panel id="selected-file">
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
+    <todo-panel id="all">
+      <are-packages-shown value="true" />
+      <is-autoscroll-to-source value="true" />
+    </todo-panel>
   </component>
   <component name="ToolWindowManager">
-    <frame x="1912" y="-8" width="1382" height="744" extended-state="6" />
+    <frame x="-8" y="-8" width="1936" height="1056" extended-state="6" />
     <editor active="true" />
     <layout>
-      <window_info content_ui="combo" id="Project" order="0" visible="true" weight="0.3065859" />
-      <window_info anchor="bottom" id="TODO" order="6" />
-      <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
+      <window_info anchor="bottom" id="TODO" order="6" weight="0.32897604" />
       <window_info anchor="right" id="Quick Notes" order="3" />
       <window_info anchor="bottom" id="Event Log" order="9" side_tool="true" />
+      <window_info anchor="bottom" id="Version Control" order="10" weight="0.32897604" />
       <window_info anchor="bottom" id="Run" order="2" weight="0.32936078" />
-      <window_info anchor="bottom" id="Version Control" order="10" weight="0.32936078" />
+      <window_info anchor="bottom" id="Terminal" order="8" visible="true" weight="0.38779956" />
+      <window_info anchor="bottom" id="TypeScript" />
+      <window_info active="true" content_ui="combo" id="Project" order="0" visible="true" weight="0.30986667" />
+      <window_info anchor="bottom" id="Docker" order="7" show_stripe_button="false" />
+      <window_info anchor="bottom" id="Find" order="1" />
       <window_info id="Structure" order="1" side_tool="true" weight="0.25" />
-      <window_info active="true" anchor="bottom" id="Terminal" order="8" visible="true" weight="0.36468646" />
-      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
       <window_info id="Favorites" order="3" side_tool="true" />
+      <window_info anchor="bottom" id="Debug" order="3" weight="0.4" />
       <window_info anchor="right" content_ui="combo" id="Hierarchy" order="2" weight="0.25" />
       <window_info id="npm" order="2" side_tool="true" />
       <window_info anchor="bottom" id="Inspection" order="5" weight="0.4" />
@@ -271,7 +426,6 @@
       <window_info anchor="right" id="Ant Build" order="1" weight="0.25" />
       <window_info anchor="bottom" id="Message" order="0" />
       <window_info anchor="bottom" id="Cvs" order="4" weight="0.25" />
-      <window_info anchor="bottom" id="Find" order="1" />
     </layout>
   </component>
   <component name="TypeScriptGeneratedFilesManager">
@@ -281,32 +435,6 @@
     <option name="myLimit" value="2678400000" />
   </component>
   <component name="editorHistoryManager">
-    <entry file="file://$PROJECT_DIR$/src/DisplayUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret column="36" selection-start-column="36" selection-end-column="36" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/ArrayUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/index.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="17">
-          <caret line="1" lean-forward="true" selection-start-line="1" selection-end-line="1" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/lib/ArrayUtils/ArrayUtils.js">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/lib/ArrayUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
-    <entry file="file://$PROJECT_DIR$/es/ArrayUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/es/ArrayUtils/ArrayUtils.js">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="323">
@@ -331,27 +459,20 @@
     <entry file="file://$PROJECT_DIR$/es/ArrayUtils/index.js">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/.gitignore">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="119">
-          <caret line="7" selection-start-line="7" selection-end-line="7" />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/lib/ArrayUtils/ArrayUtils.js">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
     <entry file="file://$PROJECT_DIR$/lib/ArrayUtils/index.js">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/tests/index-test.js">
+    <entry file="file://$PROJECT_DIR$/tests/index-test.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="34">
           <caret line="4" column="10" selection-start-line="4" selection-start-column="10" selection-end-line="4" selection-end-column="10" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/tests/PaginationUtils.test.js">
+    <entry file="file://$PROJECT_DIR$/tests/PaginationUtils.test.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="468">
           <caret line="47" column="54" selection-start-line="47" selection-start-column="54" selection-end-line="47" selection-end-column="54" />
@@ -372,7 +493,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/tests/GeneratorUtils.test.js">
+    <entry file="file://$PROJECT_DIR$/tests/GeneratorUtils.test.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-line="14" selection-end-column="3" />
@@ -386,121 +507,69 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/tests/ArrayUtils.test.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="468">
-          <caret line="33" column="17" selection-start-line="33" selection-start-column="7" selection-end-line="33" selection-end-column="17" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/tests/DisplayUtils.test.js">
+    <entry file="file://$PROJECT_DIR$/tests/DisplayUtils.test.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="204">
           <caret line="12" column="40" selection-start-line="12" selection-start-column="40" selection-end-line="12" selection-end-column="40" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="136">
-          <caret line="9" column="31" selection-start-line="9" selection-start-column="31" selection-end-line="9" selection-end-column="31" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/DisplayUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/DisplayUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-column="77" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/GeneratorUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/GeneratorUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-column="47" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/MathUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/MathUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-column="46" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/MathUtils/MathUtils.js">
+    <entry file="file://$PROJECT_DIR$/src/MathUtils/MathUtils.ts">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/MyDateUtils/MyDateUtils.js">
+    <entry file="file://$PROJECT_DIR$/src/MyDateUtils/MyDateUtils.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret column="61" lean-forward="true" selection-start-column="61" selection-end-column="61" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/MyDateUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/MyDateUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-column="41" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/PaginationUtils/PaginationUtils.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="-56">
-          <caret line="19" column="19" selection-start-line="19" selection-start-column="19" selection-end-line="19" selection-end-column="19" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/ObjectUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/ObjectUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret column="58" selection-end-column="102" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/SortUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret selection-end-column="60" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/SortUtils/SortUtils.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="255">
-          <caret line="15" column="41" selection-start-line="15" selection-start-column="41" selection-end-line="15" selection-end-column="41" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/PaginationUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/PaginationUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret selection-end-column="50" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/StrUtils/StrUtils.js">
-      <provider selected="true" editor-type-id="text-editor" />
-    </entry>
     <entry file="file://$PROJECT_DIR$/.idea/workspace.xml">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="1054">
           <caret line="62" column="17" selection-start-line="62" selection-start-column="17" selection-end-line="62" selection-end-column="17" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/StrUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret selection-end-column="35" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/package.json">
-      <provider selected="true" editor-type-id="text-editor">
-        <state relative-caret-position="119">
-          <caret line="7" column="9" selection-start-line="7" selection-start-column="8" selection-end-line="7" selection-end-column="9" />
         </state>
       </provider>
     </entry>
@@ -532,7 +601,7 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/FuncUtils/index.js">
+    <entry file="file://$PROJECT_DIR$/src/FuncUtils/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state>
           <caret column="22" selection-start-column="22" selection-end-column="22" />
@@ -542,7 +611,7 @@
     <entry file="file://$PROJECT_DIR$/lib/FuncUtils/FuncUtils.js">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/FuncUtils/FuncUtils.js">
+    <entry file="file://$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="34">
           <caret line="2" column="23" selection-start-line="2" selection-start-column="16" selection-end-line="2" selection-end-column="23" />
@@ -552,17 +621,10 @@
     <entry file="file://$PROJECT_DIR$/lib/index.js">
       <provider selected="true" editor-type-id="text-editor" />
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/index.js">
+    <entry file="file://$PROJECT_DIR$/src/index.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="102">
           <caret line="6" column="11" selection-start-line="6" selection-start-column="11" selection-end-line="6" selection-end-column="11" />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/src/ArrayUtils/index.js">
-      <provider selected="true" editor-type-id="text-editor">
-        <state>
-          <caret column="21" selection-start-column="21" selection-end-column="21" />
         </state>
       </provider>
     </entry>
@@ -573,24 +635,135 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.js">
+    <entry file="file://$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="51">
           <caret line="3" column="3" selection-start-line="3" selection-start-column="3" selection-end-line="3" selection-end-column="3" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/GeneratorUtils/GeneratorUtils.js">
+    <entry file="file://$PROJECT_DIR$/src/GeneratorUtils/GeneratorUtils.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="34">
           <caret line="2" column="22" selection-start-line="2" selection-start-column="22" selection-end-line="2" selection-end-column="22" />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.js">
+    <entry file="file://$PROJECT_DIR$/.travis.yml">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/CONTRIBUTING.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor />
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/ArrayUtils/index.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret column="21" selection-start-column="21" selection-end-column="21" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/StrUtils/StrUtils.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="277">
+          <caret line="36" column="13" selection-start-line="36" selection-start-column="13" selection-end-line="36" selection-end-column="13" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/StrUtils/index.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret selection-end-column="35" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/SortUtils/SortUtils.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="255">
+          <caret line="15" column="41" selection-start-line="15" selection-start-column="41" selection-end-line="15" selection-end-column="41" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/SortUtils/index.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state>
+          <caret selection-end-column="60" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/PaginationUtils/PaginationUtils.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="79">
+          <caret line="19" column="19" selection-start-line="19" selection-start-column="19" selection-end-line="19" selection-end-column="19" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/README.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor>
+            <caret column="14" selection-start-column="14" selection-end-column="14" />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/tsconfig.json">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="187">
+          <caret line="11" column="26" selection-start-line="11" selection-start-column="26" selection-end-line="11" selection-end-column="26" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/jest.config.js">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="34">
+          <caret line="2" column="19" selection-start-line="2" selection-start-column="19" selection-end-line="2" selection-end-column="19" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/tests/ArrayUtils.test.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="204">
+          <caret line="12" column="34" lean-forward="true" selection-start-line="12" selection-start-column="34" selection-end-line="12" selection-end-column="34" />
+          <folding>
+            <element signature="e#0#27#0" expanded="true" />
+          </folding>
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/DisplayUtils/DisplayUtils.ts">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="170">
+          <caret line="11" column="45" selection-start-line="11" selection-start-column="45" selection-end-line="11" selection-end-column="45" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/dist/index.js">
+      <provider selected="true" editor-type-id="text-editor" />
+    </entry>
+    <entry file="file://$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.ts">
       <provider selected="true" editor-type-id="text-editor">
         <state relative-caret-position="119">
-          <caret line="19" column="30" selection-start-line="19" selection-start-column="13" selection-end-line="19" selection-end-column="30" />
+          <caret line="7" column="59" lean-forward="true" selection-start-line="7" selection-start-column="59" selection-end-line="7" selection-end-column="59" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/package.json">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="221">
+          <caret line="13" column="44" selection-start-line="13" selection-start-column="44" selection-end-line="13" selection-end-column="44" />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/.gitignore">
+      <provider selected="true" editor-type-id="text-editor">
+        <state relative-caret-position="85">
+          <caret line="5" column="5" selection-start-line="5" selection-start-column="5" selection-end-line="5" selection-end-column="5" />
         </state>
       </provider>
     </entry>

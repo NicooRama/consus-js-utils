@@ -1,5 +1,5 @@
 import {normalizeAccessor} from "../ObjectUtils/ObjectUtils";
-import {StrUtils} from "../StrUtils";
+import {StrUtils} from "../StrUtils/index";
 
 export const displayString = (item) => item;
 export const displayObject = (item, property) => normalizeAccessor(item,property);
@@ -9,7 +9,7 @@ export const displayObject = (item, property) => normalizeAccessor(item,property
  * @param displayForm: puede ser una funcion, una property o nada.
  * @returns {Function|(function(*): *)}
  */
-export const normalizeDisplay = (displayForm) => {
+export const normalizeDisplay = (displayForm?) => {
     if(!displayForm) return displayString;
     /**Si es una string, es el string de la property del objeto**/
     if(StrUtils.isString(displayForm)) return (item) => displayObject(item, displayForm);

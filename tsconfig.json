@@ -6,9 +6,9 @@
     "sourceMap": true,
     "inlineSources": true,
     "esModuleInterop": true,
-    "baseUrl": "./packages",
+    "baseUrl": "./src",
     "declaration": true
   },
-  "include": ["packages/**/src/**/*.ts", "packages/**/test/**/*.ts", "packages/index.ts"],
+  "include": ["src/**/*.ts", "src/**/test/**/*.ts", "src/index.ts"],
   "exclude": ["node_modules", ".vscode", ".idea"]
 }
