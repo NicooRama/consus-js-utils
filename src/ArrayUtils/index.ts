@@ -1,1 +1,1 @@
-export {removeByProperty, replaceOrPushById, removeByIndex, removeById} from "./ArrayUtils"
+export {removeByProperty, replaceOrPushById, removeByIndex, removeById, range, isLastElement} from "./ArrayUtils"

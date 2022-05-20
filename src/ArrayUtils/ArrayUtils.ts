@@ -41,3 +41,6 @@ export const removeByNormalId = (array: any[], value:any): void => {
  * @returns {T[]}
  */
 export const removeByIndex = (array: any[], index: number): any[] => array.splice(index, 1);
+
+export const range = (quantity: number, generator: () => any) => Array.from({length: quantity}, generator)
+export const isLastElement = (array: any[], index: number) => (index + 1) >= array.length;
