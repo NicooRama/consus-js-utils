@@ -2,11 +2,10 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="">
+      <change afterPath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.test.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtils/ArrayUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/ArrayUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/ArrayUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FuncUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/index.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SortUtils/SortUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/SortUtils.ts" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/SortUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/index.ts" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
@@ -109,7 +108,7 @@
   </component>
   <component name="PropertiesComponent">
     <property name="WebServerToolWindowFactoryState" value="false" />
-    <property name="last_opened_file_path" value="$PROJECT_DIR$" />
+    <property name="last_opened_file_path" value="$PROJECT_DIR$/src/FuncUtils" />
     <property name="nodejs_package_manager_path" value="npm" />
     <property name="ts.external.directory.path" value="$PROJECT_DIR$/node_modules/typescript/lib" />
     <property name="typescript-compiler-editor-notification" value="false" />
@@ -117,6 +116,7 @@
   </component>
   <component name="RecentsManager">
     <key name="CopyFile.RECENT_KEYS">
+      <recent name="F:\Proyectos\consus-utils\src\FuncUtils" />
       <recent name="C:\Proyectos\consus-utils" />
     </key>
   </component>
@@ -189,7 +189,8 @@
       <workItem from="1621218514266" duration="695000" />
       <workItem from="1621256083883" duration="6000" />
       <workItem from="1625716046264" duration="831000" />
-      <workItem from="1653008431100" duration="1898000" />
+      <workItem from="1653008431100" duration="3418000" />
+      <workItem from="1658359172058" duration="55000" />
     </task>
     <servers />
   </component>

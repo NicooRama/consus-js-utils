@@ -1,3 +1,5 @@
+import { StrUtils } from "StrUtils";
+
 export const dynamicSort = function dynamicSort(property) {
     let sortOrder = 1;
     if(property[0] === "-") {
@@ -29,3 +31,24 @@ export const dynamicSortMultiple = function dynamicSortMultiple() {
         return result;
     }
 };
+
+/**
+ * Assums searchText is normalized
+ * @param searchText
+ * @param property
+ */
+export const sortPrioritizingStart = (searchText: string, property?: string) => {
+    return ((r1: any, r2: any) => {
+        if(property) {
+            if(!r1[property]) return 1;
+            if(!r2[property]) return -1;
+        }
+        const str1 = StrUtils.normalize(property ? r1[property] : r1);
+        const str2 = StrUtils.normalize(property ? r2[property] : r2);
+        if(str1.startsWith(searchText)) return -1;
+        if(str2.startsWith(searchText)) return 1;
+        if(str1 < str2) return -1;
+        if(str1 > str2) return 1;
+        return 0;
+    })
+}

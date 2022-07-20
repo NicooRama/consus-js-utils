@@ -6,5 +6,5 @@ export {roundToTwoDecimals} from "./MathUtils"
 export {MyDateUtils} from "./MyDateUtils"
 export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor} from "./ObjectUtils"
 export {PaginationUtils} from "./PaginationUtils";
-export {dynamicSortMultiple, dynamicSort} from "./SortUtils"
+export {dynamicSortMultiple, dynamicSort, sortPrioritizingStart} from "./SortUtils"
 export {StrUtils} from "./StrUtils"

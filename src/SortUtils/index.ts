@@ -1,1 +1,1 @@
-export {dynamicSortMultiple, dynamicSort} from "./SortUtils"
+export {dynamicSortMultiple, dynamicSort, sortPrioritizingStart} from "./SortUtils"
