@@ -1,4 +1,4 @@
-import { StrUtils } from "StrUtils";
+import { StrUtils } from "../StrUtils";
 
 export const dynamicSort = function dynamicSort(property) {
     let sortOrder = 1;
