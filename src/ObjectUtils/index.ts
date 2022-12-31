@@ -1,1 +1,1 @@
-export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor} from "./ObjectUtils"
+export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor, isObject, objectToQueryParam, propertyArrayToQueryParam, objectPropertyToArray, objectToPropertiesArray, deleteUndefinedProps, clone} from "./ObjectUtils"

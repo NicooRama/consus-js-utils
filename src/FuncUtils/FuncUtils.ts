@@ -65,3 +65,7 @@ export const updateByProperty = (
     Object.assign(newArray[index],newEntity);
     return newArray;
 }
+
+export const bySomeId = (values: any[]) => {
+    return (value: any) => values.some(someValue => someValue._id === value._id);
+}

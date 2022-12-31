@@ -33,6 +33,18 @@ const toNumber = (str) => Number(str.replace(",","."));
 
 const isString = (str) => typeof str === 'string';
 
+const stringArrayToText = (phrases: string[], connector = 'y') => {
+    phrases = [...phrases];
+    let lastPhrase;
+    if(phrases.length > 1) {
+        lastPhrase = phrases.pop()
+    }
+    let text = phrases.join(', ')
+    if(lastPhrase) {
+        text += ` ${connector} ${lastPhrase}`
+    }
+    return text;
+}
 
 export const StrUtils = {
     removeAccents,
@@ -45,5 +57,6 @@ export const StrUtils = {
     count,
     isCharNumber,
     toNumber,
-    isString
+    isString,
+    stringArrayToText
 };
