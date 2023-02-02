@@ -1,16 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
   <component name="ChangeListManager">
-    <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/FuncUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/FuncUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SortUtils/SortUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/SortUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/SortUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/SortUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
-    </list>
+    <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -42,7 +33,6 @@
     <setting file="file://$PROJECT_DIR$/src/StrUtils/index.ts" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/ObjectUtils/ObjectUtils.test.ts" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/index.ts" root0="FORCE_HIGHLIGHTING" />
-    <setting file="file://$PROJECT_DIR$/dist/index.js" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/FuncUtils/FuncUtils.test.ts" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/FuncUtils/FuncUtils.ts" root0="FORCE_HIGHLIGHTING" />
     <setting file="file://$PROJECT_DIR$/src/ObjectUtils/index.ts" root0="FORCE_HIGHLIGHTING" />
@@ -217,7 +207,7 @@
       <workItem from="1672598593795" duration="1406000" />
       <workItem from="1673054400042" duration="812000" />
       <workItem from="1673115150335" duration="2394000" />
-      <workItem from="1675363486507" duration="181000" />
+      <workItem from="1675363486507" duration="506000" />
     </task>
     <servers />
   </component>
