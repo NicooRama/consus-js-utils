@@ -69,3 +69,5 @@ export const updateByProperty = (
 export const bySomeId = (values: any[]) => {
     return (value: any) => values.some(someValue => someValue._id === value._id);
 }
+
+export const any = (...booleans: any[]) => booleans.some(boolean => !!boolean);

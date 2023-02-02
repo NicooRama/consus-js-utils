@@ -52,3 +52,10 @@ export const sortPrioritizingStart = (searchText: string, property?: string) => 
         return 0;
     })
 }
+
+export const nameComparator = (a: any, b: any) => a.name.localeCompare(b.name);
+
+export const sortByName = (array: any[]) => {
+    array.sort(nameComparator);
+    return array;
+}
