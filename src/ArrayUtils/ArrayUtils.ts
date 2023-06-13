@@ -44,3 +44,16 @@ export const removeByIndex = (array: any[], index: number): any[] => array.splic
 
 export const range = (quantity: number, generator: () => any) => Array.from({length: quantity}, generator)
 export const isLastElement = (array: any[], index: number) => (index + 1) >= array.length;
+
+export const uniqueElements = (arr: any[], key = 'id') => {
+    const uniques = [];
+    return arr.filter(element => {
+        const isDuplicate = uniques.includes(element[key]);
+
+        if (!isDuplicate) {
+            uniques.push(element[key]);
+            return true;
+        }
+        return false;
+    })
+};

@@ -14,5 +14,14 @@ describe('StrUtils', () => {
             const phrases = ['foo', 'bar', 'zaz']
             expect(StrUtils.stringArrayToText(phrases)).toEqual('foo, bar y zaz')
         });
-    })
+    });
+
+    describe('removeEmojis', () => {
+        it('should remove emojis successfully', () => {
+            expect(StrUtils.removeEmojis('🦈Frescos')).toEqual('Frescos');
+        });
+        it('should remove other emojis successfully', () => {
+            expect(StrUtils.removeEmojis('🦐REBOZADOS CRUDOS')).toEqual('REBOZADOS CRUDOS');
+        });
+    });
 })

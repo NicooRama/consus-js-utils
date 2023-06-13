@@ -46,6 +46,12 @@ const stringArrayToText = (phrases: string[], connector = 'y') => {
     return text;
 }
 
+const emojisRegex = /[\uD800-\uDBFF][\uDC00-\uDFFF]|\u200D|\uFE0F|\uD83C[\uDC00-\uDFFF]|\uD83D[\uDC00-\uDFFF]|\uD83E[\uDC00-\uDFFF]|[\u2600-\u27FF]/g;
+const removeEmojis = (text: string) => {
+    // Remove emojis from the text using the regular expression
+    return text.replace(emojisRegex, '');
+}
+
 export const StrUtils = {
     removeAccents,
     normalize,
@@ -58,5 +64,6 @@ export const StrUtils = {
     isCharNumber,
     toNumber,
     isString,
-    stringArrayToText
+    stringArrayToText,
+    removeEmojis
 };
