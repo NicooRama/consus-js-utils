@@ -10,3 +10,9 @@ export const multiplesOf5 = (min: number, max: number) => {
     };
     return multiples;
 }
+
+export const renderAmount = (amount: number) => {
+    let stringAmount = amount.toLocaleString('es-AR', { maximumFractionDigits: 2, minimumFractionDigits: 2 });
+    stringAmount = stringAmount.endsWith(",00") ? stringAmount.slice(0, -3) : stringAmount;
+    return stringAmount;
+}

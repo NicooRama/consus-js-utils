@@ -52,7 +52,38 @@ const removeEmojis = (text: string) => {
     return text.replace(emojisRegex, '');
 }
 
+const depluralize = (plural: string): string => {
+    const rules: Array<[RegExp, string]> = [
+        [/es$/, ''], // Plural masculino/femenino regular
+        [/ces$/, 'z'], // Plural masculino/femenino terminado en -z
+        [/ces$/, 'z'], // Plural masculino/femenino terminado en -z
+        [/s$/, ''], // Plural neutro regular
+        [/res$/, 'r'], // Plural neutro terminado en -r
+        [/es$/, 'e'], // Plural neutro terminado en -e
+    ];
+
+    let result = plural;
+    rules.forEach(([pattern, replacement]) => {
+        if (pattern.test(result)) {
+            result = result.replace(pattern, replacement);
+        }
+    });
+
+    return result;
+};
+
+const normalizePluralization = (word: string): string => {
+    if (word.startsWith("1 ")) {
+        const str = word.substring(2);
+        return `1 ${depluralize(str)}`;
+    }
+    return word;
+}
+
+
 export const StrUtils = {
+    depluralize,
+    normalizePluralization,
     removeAccents,
     normalize,
     normalizedCompare,

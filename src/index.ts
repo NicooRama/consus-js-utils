@@ -2,7 +2,7 @@ export {removeByProperty, replaceOrPushById, removeByIndex, removeById, range, i
 export {displayString, displayObject, normalizeDisplay} from "./DisplayUtils"
 export {emptyFunc, memoize, initDate, byId, updateById, updateByName, updateByProperty, byProperty, byName, bySomeId, any} from "./FuncUtils"
 export {generateDomId} from "./GeneratorUtils";
-export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5} from "./MathUtils"
+export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount} from "./MathUtils"
 export {MyDateUtils} from "./MyDateUtils"
 export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor, deleteUndefinedProps, isObject, objectToPropertiesArray, objectPropertyToArray, propertyArrayToQueryParam, objectToQueryParam, clone} from "./ObjectUtils"
 export {PaginationUtils} from "./PaginationUtils";
@@ -10,6 +10,7 @@ export {dynamicSortMultiple, dynamicSort, sortPrioritizingStart, sortByName, nam
 import {StrUtils} from "./StrUtils"
 export {StrUtils} from "./StrUtils"
 export {isMiddleClick} from "./EventUtils/EventUtils";
+export {normalizeFilters} from "./FilterUtils/FilterUtils";
 
 const {
     removeAccents,
@@ -24,7 +25,9 @@ const {
     toNumber,
     isString,
     stringArrayToText,
-    removeEmojis
+    removeEmojis,
+    depluralize,
+    normalizePluralization
 } = StrUtils;
 
 export {
@@ -40,5 +43,7 @@ export {
     toNumber,
     isString,
     stringArrayToText,
-    removeEmojis
+    removeEmojis,
+    depluralize,
+    normalizePluralization
 }
