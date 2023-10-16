@@ -4,15 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="">
-      <change afterPath="$PROJECT_DIR$/src/FilterUtils/FilterUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/package-lock.json" beforeDir="false" afterPath="$PROJECT_DIR$/package-lock.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StrUtils/StrUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrUtils/StrUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
-    </list>
+    <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -252,7 +244,7 @@
       <workItem from="1696729377269" duration="611000" />
       <workItem from="1696783034867" duration="1313000" />
       <workItem from="1696856218439" duration="1715000" />
-      <workItem from="1697484638884" duration="823000" />
+      <workItem from="1697484638884" duration="986000" />
     </task>
     <servers />
   </component>
