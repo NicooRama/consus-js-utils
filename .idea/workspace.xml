@@ -5,13 +5,7 @@
   </component>
   <component name="ChangeListManager">
     <list default="true" id="5821d458-ec05-44d1-bd79-ee16203eb546" name="Default" comment="">
-      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/package.json" beforeDir="false" afterPath="$PROJECT_DIR$/package.json" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/MathUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/MathUtils/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/MathUtils/index.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StrUtils/StrUtils.test.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrUtils/StrUtils.test.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/StrUtils/StrUtils.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/StrUtils/StrUtils.ts" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/index.ts" beforeDir="false" afterPath="$PROJECT_DIR$/src/index.ts" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -269,7 +263,7 @@
       <workItem from="1696856218439" duration="1715000" />
       <workItem from="1697484638884" duration="1876000" />
       <workItem from="1699897931960" duration="872000" />
-      <workItem from="1701383050252" duration="661000" />
+      <workItem from="1701383050252" duration="827000" />
     </task>
     <servers />
   </component>
