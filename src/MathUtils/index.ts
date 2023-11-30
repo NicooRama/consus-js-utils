@@ -1,1 +1,1 @@
-export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount} from "./MathUtils"
+export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount, sum} from "./MathUtils"

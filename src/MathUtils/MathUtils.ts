@@ -1,3 +1,15 @@
+
+const execSum = (data) => data.reduce((accumulator, currentValue) => {
+    return accumulator + currentValue
+}, 0);
+
+export const sum = (data: (number | any)[], property?: string) => {
+    if(!property) {
+        return execSum(data);
+    }
+    return execSum(data.map((d) => d[property]));
+}
+
 export const roundToTwoDecimals = (num: number): number => Math.round(num * 100) / 100;
 
 export const roundToNext5 = (x: number) => Math.ceil(x/5)*5

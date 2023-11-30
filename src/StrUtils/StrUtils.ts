@@ -80,8 +80,64 @@ const normalizePluralization = (word: string): string => {
     return word;
 }
 
+export function stringToBoolean(str: string) {
+    if(!str) return false;
+    return str.toLowerCase() === 'true';
+}
+
+export function extractBetween(text: string, word1: string, word2: string) {
+    const firstIndex = text.indexOf(word1);
+    if(firstIndex === -1) return '';
+    const start = firstIndex + word1.length;
+    if(!word2) {
+        return text.substring(start);
+    }
+    const end = text.indexOf(word2, start);
+    if(end === -1) return '';
+    return text.substring(start, end);
+}
+
+export const numberToRoman = (num: string | number): string => {
+    if (typeof num === 'string') {
+        num = parseInt(num);
+    }
+    if (num < 1) {
+        throw new Error('numberToRoman only accepts numbers greater than 0');
+    }
+    if (num > 3999) {
+        throw new Error('numberToRoman only accepts numbers less than 4000');
+    }
+    const romanNumerals: { [key: number]: string } = {
+        1: 'I',
+        4: 'IV',
+        5: 'V',
+        9: 'IX',
+        10: 'X',
+        40: 'XL',
+        50: 'L',
+        90: 'XC',
+        100: 'C',
+        400: 'CD',
+        500: 'D',
+        900: 'CM',
+        1000: 'M'
+    };
+    const romanNumeralKeys = Object.keys(romanNumerals).map(Number).reverse();
+    let romanNumeral = '';
+    romanNumeralKeys.forEach(key => {
+        while ((num as number) >= key) {
+            romanNumeral += romanNumerals[key];
+            (num as number) -= key;
+        }
+    });
+    return romanNumeral;
+}
+
 
 export const StrUtils = {
+    stringToBoolean,
+    extractBetween,
+    numberToRoman,
     depluralize,
     normalizePluralization,
     removeAccents,

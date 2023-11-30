@@ -2,7 +2,7 @@ export {removeByProperty, replaceOrPushById, removeByIndex, removeById, range, i
 export {displayString, displayObject, normalizeDisplay} from "./DisplayUtils"
 export {emptyFunc, memoize, initDate, byId, updateById, updateByName, updateByProperty, byProperty, byName, bySomeId, any} from "./FuncUtils"
 export {generateDomId} from "./GeneratorUtils";
-export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount} from "./MathUtils"
+export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount, sum} from "./MathUtils"
 export {MyDateUtils} from "./MyDateUtils"
 export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor, deleteUndefinedProps, isObject, objectToPropertiesArray, objectPropertyToArray, propertyArrayToQueryParam, objectToQueryParam, clone} from "./ObjectUtils"
 export {PaginationUtils} from "./PaginationUtils";
@@ -27,7 +27,10 @@ const {
     stringArrayToText,
     removeEmojis,
     depluralize,
-    normalizePluralization
+    normalizePluralization,
+    extractBetween,
+    stringToBoolean,
+    numberToRoman
 } = StrUtils;
 
 export {
@@ -45,5 +48,8 @@ export {
     stringArrayToText,
     removeEmojis,
     depluralize,
-    normalizePluralization
+    normalizePluralization,
+    extractBetween,
+    stringToBoolean,
+    numberToRoman
 }
