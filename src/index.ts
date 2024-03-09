@@ -4,7 +4,7 @@ export {emptyFunc, memoize, initDate, byId, updateById, updateByName, updateByPr
 export {generateDomId} from "./GeneratorUtils";
 export {roundToTwoDecimals, roundToNext5, roundToPrev5, multiplesOf5, renderAmount, sum} from "./MathUtils"
 export {MyDateUtils} from "./MyDateUtils"
-export {normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor, deleteUndefinedProps, isObject, objectToPropertiesArray, objectPropertyToArray, propertyArrayToQueryParam, objectToQueryParam, clone} from "./ObjectUtils"
+export {getIn, normalizeContainerAccessor, lastAccessor, ObjectUtils, normalizeAccessor, deleteUndefinedProps, isObject, objectToPropertiesArray, objectPropertyToArray, propertyArrayToQueryParam, objectToQueryParam, clone} from "./ObjectUtils"
 export {PaginationUtils} from "./PaginationUtils";
 export {dynamicSortMultiple, dynamicSort, sortPrioritizingStart, sortByName, nameComparator} from "./SortUtils"
 import {StrUtils} from "./StrUtils"

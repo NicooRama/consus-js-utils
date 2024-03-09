@@ -66,10 +66,21 @@ export const deleteUndefinedProps = (object: any) => {
 
 export const clone = (object: any) => JSON.parse(JSON.stringify(object));
 
+export function getIn(object: any, keys: string | string[], defaultVal?: any) {
+    keys = Array.isArray(keys) ? keys : keys.split('.');
+    object = object[keys[0]];
+    if (object && keys.length > 1) {
+        return getIn(object, keys.slice(1), defaultVal);
+    }
+    return object === undefined ? defaultVal : object;
+}
+
+
 export const ObjectUtils = {
     isEmpty: (object) => object === undefined || object === null || object === "" || isObjectEmpty(object),
     isObjectEmpty,
     normalizeAccessor,
     normalizeContainerAccessor,
-    lastAccessor
+    lastAccessor,
+    getIn,
 };
